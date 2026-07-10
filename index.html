@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bits&Bytes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        
+        <header class="header-wrapper">
+            <div class="header-left">
+                <div class="search-container">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" class="search-bar" id="searchInput" placeholder="Поиск...">
+                </div>
+            </div>
+            
+            <div class="header-right">
+                <div class="logo">Bits&Bytes</div>
+                <div class="login-btn-container">
+                    <a href="#" class="login-circle-btn" id="openLoginBtn" title="Войти">👤</a>
+                </div>
+            </div>
+        </header>
+
+        <main class="content">
+            <!-- Секция баннера --> 
+
+            <section class="hero-banner">
+
+                <h1>Bits&Bytes — твой путь к мощному ПК</h1>
+                <p>Собирай, настраивай и покупай с уверенностью</p>
+            </section>
+
+            <!-- Секция предложений и политики -->
+            <section class="info-section">
+                <div class="promo-box">✨ Спецпредложение: Скидка 10% на все GPU при покупке CPU</div>
+                <div class="policy-box">
+                    <h3>Наша политика</h3>
+                    <p>Мы гарантируем совместимость всех компонентов и предоставляем техническую поддержку на всех этапах сборки.</p>
+                </div>
+            </section>
+
+            <div class="configurator">
+                <h2>Популярные компоненты</h2>
+                <div class="catalog-grid" id="catalogGrid"></div>              
+            </div>
+        </main>
+
+        <footer class="footer">
+            <a href="catalog.html" class="footer-btn">
+                <span class="desktop-text">≡ каталог</span>
+                <span class="mobile-icon">≡</span>
+            </a>
+            
+            <div class="center-circle">
+                <div class="center-icon">
+                    <img src="image\pngwing.com.png" width="90" alt="home">
+                </div>
+            </div>
+            
+            <a href="basket.html" class="footer-btn">
+                <span class="desktop-text">🛒 корзина</span>
+                <span class="mobile-icon">🛒</span>
+            </a>
+        </footer>
+        
+    </div>
+
+    <div class="login-overlay" id="loginModal">
+        <div class="floating-comps">
+            <div class="f-comp gpu" img src="image/image 15.png"></div>
+            <div class="f-comp cpu" img src="image 31.png"></div>
+            <div class="f-comp ram" img src="image 24.png"></div>
+            <div class="f-comp cooler" img src="image 14.png"></div>
+            <div class="f-comp mb" img src="image 23.png"></div>
+        </div>
+
+        <div class="login-box">
+            <button class="close-login-btn" id="closeLoginBtn">✖</button>
+            <input type="text" id="loginUser" class="login-input" placeholder="Логин">
+            <input type="password" id="loginPass" class="login-input" placeholder="Пароль">
+            <div class="login-actions">
+                <button id="submitLogin" class="login-submit">войти</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
